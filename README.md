@@ -1,4 +1,4 @@
 # oficina-git
 
-## prieiro repositorio
+## primeiro repositorio
 
